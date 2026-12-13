@@ -1,0 +1,10 @@
+a=10 # integer
+b=10.5 # float
+c="Hello" # string  
+d='World' # string
+e="123" # string
+f=True # boolean
+g=False # boolean
+h=None # NoneType
+i="" # empty string
+j=" " # string with spaces
