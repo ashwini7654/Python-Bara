@@ -1,0 +1,9 @@
+x=2
+x+=4
+print(x)
+y=20
+y-=2
+print(y)
+z=20
+z*=3
+print(z)
